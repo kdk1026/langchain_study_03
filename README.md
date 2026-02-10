@@ -3,7 +3,7 @@
 
 ## 라이브러리
 ```
-pip install -U langchain langchain-google-genai python-dotenv
+pip install -U langchain langchain-google-genai python-dotenv langchain-openai
 ```
 
 <br />
